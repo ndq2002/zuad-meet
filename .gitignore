@@ -1,0 +1,12 @@
+# Never commit binary installers into Git history — upload them to GitHub Releases Assets only.
+*.zip
+*.tar.gz
+*.exe
+*.apk
+*.dmg
+*.deb
+*.rpm
+*.lic
+.env
+.DS_Store
+Thumbs.db
